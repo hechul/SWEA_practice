@@ -34,7 +34,7 @@ SWEA 문제를 Java로 풀며 코딩 실력을 키워가는 기록입니다.
 | 1244 | 최대 상금 | [MaximumPrize.java](./MaximumPrize.java) · [복습 풀이](./MaximumPrize2.java) |
 | 1285 | 아름이의 돌 던지기 | [StoneThrowing.java](./StoneThrowing.java) |
 | 1289 | 원재의 메모리 복구하기 | [MemoryRestoration.java](./MemoryRestoration.java) |
-| 1486 | 장훈이의 높은 선반 | [HighShelf.java](./HighShelf.java) |
+| 1486 | 장훈이의 높은 선반 | [첫 번째 풀이](./HighShelf.java) · [두 번째 풀이](./HighShelf2.java) |
 | 1493 | 수의 새로운 연산 | [첫 번째 풀이](./NumberAddition.java) · [두 번째 풀이](./NumberAddition2.java) · [세 번째 풀이](./NumberAddition3.java) |
 | 1860 | 진기의 최고급 붕어빵 | [FishBread.java](./FishBread.java) |
 | 1859 | 백만 장자 프로젝트 | [MillionaireProject.java](./MillionaireProject.java) |
