@@ -39,6 +39,7 @@ SWEA 문제를 Java로 풀며 코딩 실력을 키워가는 기록입니다.
 | 1860 | 진기의 최고급 붕어빵 | [FishBread.java](./FishBread.java) |
 | 1859 | 백만 장자 프로젝트 | [MillionaireProject.java](./MillionaireProject.java) |
 | 1861 | 정사각형 방 | [SquareRoom.java](./SquareRoom.java) |
+| 1868 | 파핑파핑 지뢰찾기 (D4, SSAFY 17기 사전학습) | [Minesweeper.java](./Minesweeper.java) |
 | 1873 | 상호의 배틀필드 | [Battlefield.java](./Battlefield.java) |
 | 1949 | 등산로 조성 | [HikingTrailConstruction.java](./HikingTrailConstruction.java) |
 | 1952 | 수영장 | [SwimmingPool.java](./SwimmingPool.java) |
