@@ -1,8 +1,8 @@
 # 🌱 SWEA Algorithm Practice
 
-SWEA 문제를 Java로 풀며 코딩 실력을 키워가는 기록입니다.
+SWEA 문제를 Java와 Python으로 풀며 코딩 실력을 키워가는 기록입니다.
 
-`Java` · `SWEA` · `알고리즘 학습`
+`Java` · `Python` · `SWEA` · `알고리즘 학습`
 
 ## 🎯 학습 목표
 
@@ -13,6 +13,8 @@ SWEA 문제를 Java로 풀며 코딩 실력을 키워가는 기록입니다.
 ## 📚 풀이 목록
 
 파일명을 누르면 해당 문제의 풀이 코드로 이동합니다.
+
+### Java
 
 | 번호 | 문제 | 풀이 |
 | --- | --- | --- |
@@ -93,6 +95,12 @@ SWEA 문제를 Java로 풀며 코딩 실력을 키워가는 기록입니다.
 | 11315 | 오목 판정 | [FiveInARow.java](./FiveInARow.java) |
 | 12712 | 파리퇴치3 (SSAFY 17기 사전학습) | [FlyExtermination3.java](./FlyExtermination3.java) |
 
+### Python
+
+| 번호 | 문제 | 난이도 | 풀이 |
+| --- | --- | --- | --- |
+| 1989 | 초심자의 회문 검사 | D2 | [1989.py](./Python/1989.py) |
+
 ## 💻 풀이 실행하기
 
 각 Java 파일은 독립적인 문제 풀이입니다. SWEA 제출용 코드의 클래스 이름이 `Solution`인 경우, 코드를 `Solution.java`에 복사해 실행하세요.
@@ -100,6 +108,12 @@ SWEA 문제를 Java로 풀며 코딩 실력을 키워가는 기록입니다.
 ```bash
 javac Solution.java
 java Solution
+```
+
+Python 풀이는 다음과 같이 실행할 수 있습니다.
+
+```bash
+python Python/1989.py
 ```
 
 실행한 뒤 해당 문제의 입력을 입력하면 결과를 확인할 수 있습니다.
